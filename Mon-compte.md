@@ -17,9 +17,7 @@ d'authentification (Aegis, Authy, Google Authenticator…).
 À l'activation, **des codes de secours** sont donnés : notez-les ailleurs que
 dans le téléphone. Ce sont eux qui évitent de s'enfermer dehors.
 
-> 📸 **Capture à placer ici — `images/otp.png`**
-> L'appairage : le QR code, le champ de vérification, et la liste des codes de
-> secours à conserver.
+![OTP](https://raw.githubusercontent.com/iSh0ck/HomeGED/refs/heads/main/wiki/images/otp.png)
 
 ## Appareils connectés
 
@@ -38,6 +36,4 @@ Ces choix sont **les vôtres** : ils ne changent rien pour les autres.
 | **Lignes par page du registre** | 25 à 200, ou celle du foyer. Cinquante tiennent sur un grand écran et débordent sur un portable. |
 | **Rappels par courriel** | Décocher ne fait rien perdre : les rappels restent dans l'application. |
 
-> 📸 **Capture à placer ici — `images/mon-compte.png`**
-> La section Affichage de « Mon compte » : le choix du mode d'ouverture, les
-> vignettes de thème, les langues et les lignes par page.
+![Mon compte](https://raw.githubusercontent.com/iSh0ck/HomeGED/refs/heads/main/wiki/images/mon-compte.png)
