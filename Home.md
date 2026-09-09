@@ -36,4 +36,4 @@ séparées selon celle à qui elles s'adressent :
 
 ---
 
-![Le registre](https://raw.githubusercontent.com/iSh0ck/HomeGED/refs/heads/main/wiki/images/accueil.png)
+![Accueil](https://raw.githubusercontent.com/iSh0ck/HomeGED/refs/heads/main/wiki/images/accueil.png)
