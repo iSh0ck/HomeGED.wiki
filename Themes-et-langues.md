@@ -19,9 +19,7 @@ Le foyer en choisit un dans *Administration → Réglages généraux → Afficha
 **chacun peut le remplacer** depuis *Mon compte*. La couleur d'accent, elle,
 reste au foyer : elle fait partie de son identité.
 
-> 📸 **Capture à placer ici — `images/themes-choix.png`**
-> Le sélecteur de thème dans « Mon compte », avec les cinq vignettes et leur
-> description.
+![Thèmes](https://raw.githubusercontent.com/iSh0ck/HomeGED/refs/heads/main/wiki/images/themes-choix.png)
 
 ### Ajouter un thème
 
