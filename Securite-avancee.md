@@ -115,9 +115,7 @@ sudo fail2ban-client status homeged
 > **par compte** ; fail2ban agit **par adresse**, et coupe avant que la requête
 > n'atteigne l'application. Les deux se complètent, aucune ne remplace l'autre.
 
-> 📸 **Capture à placer ici — `images/tentatives-connexion.png`**
-> L'écran « Tentatives de connexion » de l'administration, montrant une adresse
-> verrouillée et le bouton pour la débloquer.
+![Tentatives connexions](https://raw.githubusercontent.com/iSh0ck/HomeGED/refs/heads/main/wiki/images/tentatives-connexion.png)
 
 ### 5. Sauvegarder ailleurs
 
