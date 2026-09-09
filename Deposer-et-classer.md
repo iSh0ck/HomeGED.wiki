@@ -42,9 +42,7 @@ saurait lire : un acte notarié, une carte grise, un entretien de véhicule.
 On y crée une entrée à la main, avec ses champs, et **facultativement** un
 fichier glissé dessus.
 
-> 📸 **Capture à placer ici — `images/fiche.png`**
-> La création d'une entrée dans une fiche « Entretiens » : les champs déclarés,
-> le sélecteur de véhicule, le champ « factures liées », et la zone de dépôt.
+![Fiche](https://raw.githubusercontent.com/iSh0ck/HomeGED/refs/heads/main/wiki/images/fiche.png)
 
 ## Les pièces jointes
 
