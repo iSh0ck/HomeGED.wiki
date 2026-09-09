@@ -36,4 +36,6 @@ séparées selon celle à qui elles s'adressent :
 
 ---
 
-![Accueil](https://raw.githubusercontent.com/iSh0ck/HomeGED/refs/heads/main/wiki/images/accueil.png)
+> 📸 **Capture à placer ici — `images/accueil.png`**
+> La page d'accueil telle qu'on la voit en arrivant : le tableau de bord avec ses
+> cases chiffrées et ses deux graphiques, la navigation à gauche.
