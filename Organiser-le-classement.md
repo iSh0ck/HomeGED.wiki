@@ -14,9 +14,7 @@ le reste découle.
 Un type a **son dossier de dépôt** sous `ocr_wait/`, créé et renommé par
 l'application. On y dépose ; on n'y crée rien.
 
-> 📸 **Capture à placer ici — `images/categories.png`**
-> L'écran Catégories : l'arborescence avec les trois natures distinguées, et le
-> formulaire de création montrant le choix de la nature et du parent.
+![Catégories](https://raw.githubusercontent.com/iSh0ck/HomeGED/refs/heads/main/wiki/images/categories.png)
 
 ## L'ordre dans lequel monter un classement
 
@@ -41,9 +39,7 @@ avec l'état de chacune :
 * **ce que le tableau montre** — les colonnes ;
 * **les règles** — l'accès direct au jeu du type en cours.
 
-> 📸 **Capture à placer ici — `images/montage.png`**
-> L'écran « Assembler un type » sur *Factures*, montrant un champ dont la règle
-> est en place et un autre « à paramétrer » avec son bouton.
+![Assembler un type](https://raw.githubusercontent.com/iSh0ck/HomeGED/refs/heads/main/wiki/images/montage.png)
 
 ## Les champs attendus
 
