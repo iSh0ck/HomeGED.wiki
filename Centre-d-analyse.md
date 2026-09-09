@@ -3,7 +3,7 @@
 C'est la liste de ce qui attend quelque chose de vous. Deux natures s'y côtoient,
 et elles ne demandent pas le même geste.
 
-![Le registre](https://raw.githubusercontent.com/iSh0ck/HomeGED/refs/heads/main/wiki/images/centre-analyse.png)
+![Centre d'analyse](https://raw.githubusercontent.com/iSh0ck/HomeGED/refs/heads/main/wiki/images/centre-analyse.png)
 
 ## Les documents incomplets
 
