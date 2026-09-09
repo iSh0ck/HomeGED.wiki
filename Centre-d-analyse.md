@@ -3,9 +3,7 @@
 C'est la liste de ce qui attend quelque chose de vous. Deux natures s'y côtoient,
 et elles ne demandent pas le même geste.
 
-> 📸 **Capture à placer ici — `images/centre-analyse.png`**
-> Le Centre d'analyse avec ses deux sections : « À classer » en haut, et un
-> document incomplet en dessous avec son aperçu et le champ manquant.
+![Le registre](https://raw.githubusercontent.com/iSh0ck/HomeGED/refs/heads/main/wiki/images/centre-analyse.png)
 
 ## Les documents incomplets
 
