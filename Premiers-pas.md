@@ -5,9 +5,7 @@
 Ouvrez **http://\<la machine\>:8081**. Le compte administrateur a été créé à
 l'installation ; les autres comptes sont créés depuis l'administration.
 
-> 📸 **Capture à placer ici — `images/connexion.png`**
-> L'écran de connexion : le panneau de présentation à gauche (nom du foyer), le
-> formulaire à droite.
+![Connexion](https://raw.githubusercontent.com/iSh0ck/HomeGED/refs/heads/main/wiki/images/connexion.png)
 
 Si votre compte exige la double authentification, un second écran demande le code
 à six chiffres de votre application d'authentification.
@@ -26,9 +24,7 @@ Trois façons, selon ce que vous avez sous la main :
 Comptez une dizaine de secondes : le fichier est océrisé, ses champs sont
 extraits, il est archivé et apparaît au registre.
 
-> 📸 **Capture à placer ici — `images/depot.png`**
-> Le dossier `ocr_wait/` vu depuis l'explorateur de fichiers, avec un dossier par
-> type de document.
+![Dépôt des fichiers](https://raw.githubusercontent.com/iSh0ck/HomeGED/refs/heads/main/wiki/images/depot.png)
 
 ## Le retrouver
 
@@ -53,6 +49,4 @@ L'interface s'adapte : la navigation devient un tiroir (bouton en haut à gauche
 les fenêtres prennent l'écran entier, les tableaux défilent latéralement. Le
 dépôt depuis un téléphone passe par une fiche ou par une pièce jointe.
 
-> 📸 **Capture à placer ici — `images/telephone.png`**
-> Deux copies d'écran de téléphone côte à côte : le registre avec le tiroir
-> fermé, et le tiroir ouvert par-dessus.
+![Aperçu sur téléphone](https://raw.githubusercontent.com/iSh0ck/HomeGED/refs/heads/main/wiki/images/telephone.png)
