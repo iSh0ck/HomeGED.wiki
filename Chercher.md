@@ -13,9 +13,7 @@ Tapez trois lettres. Elle cherche **sans que vous ayez à savoir où** :
 Le **périmètre** se choisit à côté du champ : toute la GED, le type ouvert, ou ce
 que les filtres en cours laissent voir.
 
-> 📸 **Capture à placer ici — `images/recherche.png`**
-> Les résultats d'une recherche sur « Orange », montrant des documents de types
-> différents et, sous chacun, **pourquoi** il est sorti (émetteur, texte, champ).
+![Recherche](https://raw.githubusercontent.com/iSh0ck/HomeGED/refs/heads/main/wiki/images/recherche.png)
 
 ## Les filtres de colonne
 
@@ -40,9 +38,7 @@ Une combinaison de filtres qu'on retrouve d'un clic : « Factures sans titulaire
 Une vue peut être **partagée** avec le foyer ; les droits par rôle décident de
 qui la voit.
 
-> 📸 **Capture à placer ici — `images/vues.png`**
-> La navigation avec plusieurs vues enregistrées, et le registre affichant l'une
-> d'elles avec ses critères actifs.
+![Vues](https://raw.githubusercontent.com/iSh0ck/HomeGED/refs/heads/main/wiki/images/vues.png)
 
 ## Ce qui n'apparaît pas dans les résultats
 
