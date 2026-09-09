@@ -46,9 +46,7 @@ docker compose up -d --build
 L'interface répond sur **http://localhost:8081**. Le premier écran propose un
 classement de départ : « L'essentiel », « Foyer complet », ou une page blanche.
 
-> 📸 **Capture à placer ici — `images/installation.png`**
-> L'écran de première installation : le choix du modèle de classement, le nom du
-> foyer et le fuseau horaire.
+![Installation](https://raw.githubusercontent.com/iSh0ck/HomeGED/refs/heads/main/wiki/images/installation.png)
 
 ## Ce qui vit sur le disque
 
