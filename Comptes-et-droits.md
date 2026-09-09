@@ -36,9 +36,7 @@ Deux règles, et elles découlent de « les rôles s'additionnent » :
 * un rôle **sans aucune ligne** sur un champ n'y met aucune restriction ;
 * sinon, les valeurs des rôles s'ajoutent.
 
-> 📸 **Capture à placer ici — `images/roles.png`**
-> L'écran Rôles & droits : la grille des six actions par catégorie, et l'onglet
-> des droits généraux.
+![Rôles](https://raw.githubusercontent.com/iSh0ck/HomeGED/refs/heads/main/wiki/images/roles.png)
 
 ## Double authentification
 
