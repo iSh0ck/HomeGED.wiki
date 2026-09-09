@@ -17,10 +17,7 @@ pas. C'est le seul défaut de cette application qui puisse coûter des années.
 | **Y mettre aussi les archives** | Sans les PDF, une restauration rendrait un registre qui désigne des fichiers absents. Ne décochez que si vous copiez `storage/` autrement. |
 | **Prévenir si rien n'est sauvegardé depuis** | Au-delà, l'administration affiche un avertissement. Une sauvegarde qui a cessé sans qu'on le sache est pire que pas de sauvegarde. |
 
-> 📸 **Capture à placer ici — `images/sauvegarde.png`**
-> L'écran Sauvegarde : le bandeau d'état (« Dernière sauvegarde le … »), le
-> bouton « Sauvegarder maintenant », et la liste des sauvegardes avec leur
-> taille et leur état.
+![Sauvegarde](https://raw.githubusercontent.com/iSh0ck/HomeGED/refs/heads/main/wiki/images/sauvegarde.png)
 
 ### La mettre ailleurs que sur le même disque
 
