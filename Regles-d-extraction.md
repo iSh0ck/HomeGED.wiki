@@ -55,10 +55,7 @@ un traitement, et l'on découvre que le motif ne prend rien.
 Elle reste modifiable avant enregistrement : la vérification a lieu avant, pas
 après un retraitement complet.
 
-> 📸 **Capture à placer ici — `images/apprentissage.png`**
-> La fenêtre « Apprendre une règle en la montrant » : les deux onglets (document
-> de la GED / document à importer), la page avec des mots encadrés, et
-> l'expression proposée en bas avec « elle extrait bien 174.00 ».
+![Apprentissage sur document](https://raw.githubusercontent.com/iSh0ck/HomeGED/refs/heads/main/wiki/images/apprentissage.png)
 
 ## La déduction : sans expression régulière
 
